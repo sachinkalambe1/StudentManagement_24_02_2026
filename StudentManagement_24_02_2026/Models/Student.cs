@@ -8,7 +8,7 @@ namespace StudentManagement_24_02_2026.Models
 {
     public class Student : Person
     {
-        private int RollNo; // Encapsulation
+        private int RollNo; // Encapsulations
 
         public Dictionary<string, int> MarksDictionary { get; private set; }
         private int[] MarksArray;
